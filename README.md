@@ -1,6 +1,16 @@
-# Stock Price Checker
+<div align="center">
+
+# 📈 Stock Price Checker
 
 **A small Express API exercise for looking up one or two stock symbols.**
+
+![Express 4](https://img.shields.io/badge/Express-4-555555?style=flat&logo=express&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-C99500?style=flat&logo=javascript&logoColor=white)
+![HTML 5](https://img.shields.io/badge/HTML-5-E34F26?style=flat&logo=html5&logoColor=white)
+
+</div>
+
+---
 
 This project fetches quote data from the freeCodeCamp stock-price proxy and exposes it through `/api/stock-prices`. It includes a browser page and an unfinished functional-test suite.
 
